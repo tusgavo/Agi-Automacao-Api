@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dog.api.tests.BreedsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-05-04T14:46:37.879Z" hostname="GUSTAVO" time="2.172">
+  <properties/>
+  <testcase name="Deve conter raças conhecidas na lista" classname="dog.api.tests.BreedsTest" time="1.819"/>
+  <testcase name="Deve retornar todas as raças com sucesso" classname="dog.api.tests.BreedsTest" time="0.299"/>
+  <system-out><![CDATA[Request method:	GET
+Request URI:	https://dog.ceo/api/breeds/list/all
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Mon, 04 May 2026 14:47:14 GMT
+Content-Type: application/json
+Content-Length: 1057
+Connection: keep-alive
+Server: cloudflare
+X-Powered-By: PHP/8.3.29
+Access-Control-Allow-Origin: *
+Content-Encoding: gzip
+Via: 1.1 varnish (Varnish/6.3), 1.1 varnish (Varnish/6.3)
+Cache-Control: max-age=1800
+X-Cache-Age: 20415
+X-Cache-Hits: 24434
+X-Cache: HIT
+Accept-Ranges: bytes
+Age: 0
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Speculation-Rules: "/cdn-cgi/speculation"
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q0%2B4YZvqgHI%2BLSuP0FOsGWvx3wajtspTfY3jWRwl4C6THBWjrZm5iPooO5pOKyQLJf9oCt7NFnCyQNjp%2BkvWR3LdRJw%2BhcmUnKhk2d0bbfDARbrLkw4UqUub"}]}
+CF-RAY: 9f684cab5e17287d-GRU
+alt-svc: h3=":443"; ma=86400
+
+{
+    "message": {
+        "affenpinscher": [
+            
+        ],
+        "african": [
+            "wild"
+        ],
+        "airedale": [
+            
+        ],
+        "akita": [
+            
+        ],
+        "appenzeller": [
+            
+        ],
+        "australian": [
+            "kelpie",
+            "shepherd"
+        ],
+        "bakharwal": [
+            "indian"
+        ],
+        "basenji": [
+            
+        ],
+        "beagle": [
+            
+        ],
+        "bluetick": [
+            
+        ],
+        "borzoi": [
+            
+        ],
+        "bouvier": [
+            
+        ],
+        "boxer": [
+            
+        ],
+        "brabancon": [
+            
+        ],
+        "briard": [
+            
+        ],
+        "buhund": [
+            "norwegian"
+        ],
+        "bulldog": [
+            "boston",
+            "english",
+            "french"
+        ],
+        "bullterrier": [
+            "staffordshire"
+        ],
+        "cattledog": [
+            "australian"
+        ],
+        "cavapoo": [
+            
+        ],
+        "chihuahua": [
+            
+        ],
+        "chippiparai": [
+            "indian"
+        ],
+        "chow": [
+            
+        ],
+        "clumber": [
+            
+        ],
+        "cockapoo": [
+            
+        ],
+        "collie": [
+            "border"
+        ],
+        "coonhound": [
+            
+        ],
+        "corgi": [
+            "cardigan"
+        ],
+        "cotondetulear": [
+            
+        ],
+        "dachshund": [
+            
+        ],
+        "dalmatian": [
+            
+        ],
+        "dane": [
+            "great"
+        ],
+        "danish": [
+            "swedish"
+        ],
+        "deerhound": [
+            "scottish"
+        ],
+        "dhole": [
+            
+        ],
+        "dingo": [
+            
+        ],
+        "doberman": [
+            
+        ],
+        "elkhound": [
+            "norwegian"
+        ],
+        "entlebucher": [
+            
+        ],
+        "eskimo": [
+            
+        ],
+        "finnish": [
+            "lapphund"
+        ],
+        "frise": [
+            "bichon"
+        ],
+        "gaddi": [
+            "indian"
+        ],
+        "german": [
+            "shepherd"
+        ],
+        "greyhound": [
+            "indian",
+            "italian"
+        ],
+        "groenendael": [
+            
+        ],
+        "havanese": [
+            
+        ],
+        "hound": [
+            "afghan",
+            "basset",
+            "blood",
+            "english",
+            "ibizan",
+            "plott",
+            "walker"
+        ],
+        "husky": [
+            
+        ],
+        "keeshond": [
+            
+        ],
+        "kelpie": [
+            
+        ],
+        "kombai": [
+            
+        ],
+        "komondor": [
+            
+        ],
+        "kuvasz": [
+            
+        ],
+        "labradoodle": [
+            
+        ],
+        "labrador": [
+            
+        ],
+        "leonberg": [
+            
+        ],
+        "lhasa": [
+            
+        ],
+        "malamute": [
+            
+        ],
+        "malinois": [
+            
+        ],
+        "maltese": [
+            
+        ],
+        "mastiff": [
+            "bull",
+            "english",
+            "indian",
+            "tibetan"
+        ],
+        "mexicanhairless": [
+            
+        ],
+        "mix": [
+            
+        ],
+        "mountain": [
+            "bernese",
+            "swiss"
+        ],
+        "mudhol": [
+            "indian"
+        ],
+        "newfoundland": [
+            
+        ],
+        "otterhound": [
+            
+        ],
+        "ovcharka": [
+            "caucasian"
+        ],
+        "papillon": [
+            
+        ],
+        "pariah": [
+            "indian"
+        ],
+        "pekinese": [
+            
+        ],
+        "pembroke": [
+            
+        ],
+        "pinscher": [
+            "miniature"
+        ],
+        "pitbull": [
+            
+        ],
+        "pointer": [
+            "german",
+            "germanlonghair"
+        ],
+        "pomeranian": [
+            
+        ],
+        "poodle": [
+            "medium",
+            "miniature",
+            "standard",
+            "toy"
+        ],
+        "pug": [
+            
+        ],
+        "puggle": [
+            
+        ],
+        "pyrenees": [
+            
+        ],
+        "rajapalayam": [
+            "indian"
+        ],
+        "redbone": [
+            
+        ],
+        "retriever": [
+            "chesapeake",
+            "curly",
+            "flatcoated",
+            "golden"
+        ],
+        "ridgeback": [
+            "rhodesian"
+        ],
+        "rottweiler": [
+            
+        ],
+        "rough": [
+            "collie"
+        ],
+        "saluki": [
+            
+        ],
+        "samoyed": [
+            
+        ],
+        "schipperke": [
+            
+        ],
+        "schnauzer": [
+            "giant",
+            "miniature"
+        ],
+        "segugio": [
+            "italian"
+        ],
+        "setter": [
+            "english",
+            "gordon",
+            "irish"
+        ],
+        "sharpei": [
+            
+        ],
+        "sheepdog": [
+            "english",
+            "indian",
+            "shetland"
+        ],
+        "shiba": [
+            
+        ],
+        "shihtzu": [
+            
+        ],
+        "spaniel": [
+            "blenheim",
+            "brittany",
+            "cocker",
+            "irish",
+            "japanese",
+            "sussex",
+            "welsh"
+        ],
+        "spitz": [
+            "indian",
+            "japanese"
+        ],
+        "springer": [
+            "english"
+        ],
+        "stbernard": [
+            
+        ],
+        "terrier": [
+            "american",
+            "andalusian",
+            "australian",
+            "bedlington",
+            "border",
+            "boston",
+            "cairn",
+            "dandie",
+            "fox",
+            "irish",
+            "kerryblue",
+            "lakeland",
+            "norfolk",
+            "norwich",
+            "patterdale",
+            "russell",
+            "scottish",
+            "sealyham",
+            "silky",
+            "tibetan",
+            "toy",
+            "welsh",
+            "westhighland",
+            "wheaten",
+            "yorkshire"
+        ],
+        "tervuren": [
+            
+        ],
+        "vizsla": [
+            
+        ],
+        "waterdog": [
+            "spanish"
+        ],
+        "weimaraner": [
+            
+        ],
+        "whippet": [
+            
+        ],
+        "wolfhound": [
+            "irish"
+        ]
+    },
+    "status": "success"
+}
+Request method:	GET
+Request URI:	https://dog.ceo/api/breeds/list/all
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Mon, 04 May 2026 14:47:15 GMT
+Content-Type: application/json
+Content-Length: 1057
+Connection: keep-alive
+Server: cloudflare
+X-Powered-By: PHP/8.3.29
+Access-Control-Allow-Origin: *
+Content-Encoding: gzip
+Via: 1.1 varnish (Varnish/6.3), 1.1 varnish (Varnish/6.3)
+Cache-Control: max-age=1800
+X-Cache-Age: 20416
+X-Cache-Hits: 24436
+X-Cache: HIT
+Accept-Ranges: bytes
+Age: 0
+Vary: Accept-Encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Speculation-Rules: "/cdn-cgi/speculation"
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=01mai%2BnZolGSoj0Dv9Hh8r%2BXG%2Fz8t0Y2fQ9u3mCk7I1AjuSmupx9njJ92DdKWEEe9LYcHbHWOLSr9k1jzhhX9pBQiBe8pySfyfsH4MhkzImPmKabQydI%2FSXn"}]}
+CF-RAY: 9f684cb089ed1fb4-GRU
+alt-svc: h3=":443"; ma=86400
+
+{
+    "message": {
+        "affenpinscher": [
+            
+        ],
+        "african": [
+            "wild"
+        ],
+        "airedale": [
+            
+        ],
+        "akita": [
+            
+        ],
+        "appenzeller": [
+            
+        ],
+        "australian": [
+            "kelpie",
+            "shepherd"
+        ],
+        "bakharwal": [
+            "indian"
+        ],
+        "basenji": [
+            
+        ],
+        "beagle": [
+            
+        ],
+        "bluetick": [
+            
+        ],
+        "borzoi": [
+            
+        ],
+        "bouvier": [
+            
+        ],
+        "boxer": [
+            
+        ],
+        "brabancon": [
+            
+        ],
+        "briard": [
+            
+        ],
+        "buhund": [
+            "norwegian"
+        ],
+        "bulldog": [
+            "boston",
+            "english",
+            "french"
+        ],
+        "bullterrier": [
+            "staffordshire"
+        ],
+        "cattledog": [
+            "australian"
+        ],
+        "cavapoo": [
+            
+        ],
+        "chihuahua": [
+            
+        ],
+        "chippiparai": [
+            "indian"
+        ],
+        "chow": [
+            
+        ],
+        "clumber": [
+            
+        ],
+        "cockapoo": [
+            
+        ],
+        "collie": [
+            "border"
+        ],
+        "coonhound": [
+            
+        ],
+        "corgi": [
+            "cardigan"
+        ],
+        "cotondetulear": [
+            
+        ],
+        "dachshund": [
+            
+        ],
+        "dalmatian": [
+            
+        ],
+        "dane": [
+            "great"
+        ],
+        "danish": [
+            "swedish"
+        ],
+        "deerhound": [
+            "scottish"
+        ],
+        "dhole": [
+            
+        ],
+        "dingo": [
+            
+        ],
+        "doberman": [
+            
+        ],
+        "elkhound": [
+            "norwegian"
+        ],
+        "entlebucher": [
+            
+        ],
+        "eskimo": [
+            
+        ],
+        "finnish": [
+            "lapphund"
+        ],
+        "frise": [
+            "bichon"
+        ],
+        "gaddi": [
+            "indian"
+        ],
+        "german": [
+            "shepherd"
+        ],
+        "greyhound": [
+            "indian",
+            "italian"
+        ],
+        "groenendael": [
+            
+        ],
+        "havanese": [
+            
+        ],
+        "hound": [
+            "afghan",
+            "basset",
+            "blood",
+            "english",
+            "ibizan",
+            "plott",
+            "walker"
+        ],
+        "husky": [
+            
+        ],
+        "keeshond": [
+            
+        ],
+        "kelpie": [
+            
+        ],
+        "kombai": [
+            
+        ],
+        "komondor": [
+            
+        ],
+        "kuvasz": [
+            
+        ],
+        "labradoodle": [
+            
+        ],
+        "labrador": [
+            
+        ],
+        "leonberg": [
+            
+        ],
+        "lhasa": [
+            
+        ],
+        "malamute": [
+            
+        ],
+        "malinois": [
+            
+        ],
+        "maltese": [
+            
+        ],
+        "mastiff": [
+            "bull",
+            "english",
+            "indian",
+            "tibetan"
+        ],
+        "mexicanhairless": [
+            
+        ],
+        "mix": [
+            
+        ],
+        "mountain": [
+            "bernese",
+            "swiss"
+        ],
+        "mudhol": [
+            "indian"
+        ],
+        "newfoundland": [
+            
+        ],
+        "otterhound": [
+            
+        ],
+        "ovcharka": [
+            "caucasian"
+        ],
+        "papillon": [
+            
+        ],
+        "pariah": [
+            "indian"
+        ],
+        "pekinese": [
+            
+        ],
+        "pembroke": [
+            
+        ],
+        "pinscher": [
+            "miniature"
+        ],
+        "pitbull": [
+            
+        ],
+        "pointer": [
+            "german",
+            "germanlonghair"
+        ],
+        "pomeranian": [
+            
+        ],
+        "poodle": [
+            "medium",
+            "miniature",
+            "standard",
+            "toy"
+        ],
+        "pug": [
+            
+        ],
+        "puggle": [
+            
+        ],
+        "pyrenees": [
+            
+        ],
+        "rajapalayam": [
+            "indian"
+        ],
+        "redbone": [
+            
+        ],
+        "retriever": [
+            "chesapeake",
+            "curly",
+            "flatcoated",
+            "golden"
+        ],
+        "ridgeback": [
+            "rhodesian"
+        ],
+        "rottweiler": [
+            
+        ],
+        "rough": [
+            "collie"
+        ],
+        "saluki": [
+            
+        ],
+        "samoyed": [
+            
+        ],
+        "schipperke": [
+            
+        ],
+        "schnauzer": [
+            "giant",
+            "miniature"
+        ],
+        "segugio": [
+            "italian"
+        ],
+        "setter": [
+            "english",
+            "gordon",
+            "irish"
+        ],
+        "sharpei": [
+            
+        ],
+        "sheepdog": [
+            "english",
+            "indian",
+            "shetland"
+        ],
+        "shiba": [
+            
+        ],
+        "shihtzu": [
+            
+        ],
+        "spaniel": [
+            "blenheim",
+            "brittany",
+            "cocker",
+            "irish",
+            "japanese",
+            "sussex",
+            "welsh"
+        ],
+        "spitz": [
+            "indian",
+            "japanese"
+        ],
+        "springer": [
+            "english"
+        ],
+        "stbernard": [
+            
+        ],
+        "terrier": [
+            "american",
+            "andalusian",
+            "australian",
+            "bedlington",
+            "border",
+            "boston",
+            "cairn",
+            "dandie",
+            "fox",
+            "irish",
+            "kerryblue",
+            "lakeland",
+            "norfolk",
+            "norwich",
+            "patterdale",
+            "russell",
+            "scottish",
+            "sealyham",
+            "silky",
+            "tibetan",
+            "toy",
+            "welsh",
+            "westhighland",
+            "wheaten",
+            "yorkshire"
+        ],
+        "tervuren": [
+            
+        ],
+        "vizsla": [
+            
+        ],
+        "waterdog": [
+            "spanish"
+        ],
+        "weimaraner": [
+            
+        ],
+        "whippet": [
+            
+        ],
+        "wolfhound": [
+            "irish"
+        ]
+    },
+    "status": "success"
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
